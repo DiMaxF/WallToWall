@@ -34,17 +34,17 @@
   <script>
     const canvas = document.querySelector("#unity-canvas");
     const buildUrl = "Build";
-    const loaderUrl = buildUrl + "/26047bfde139aed506e7204131d07237.loader.js";
+    const loaderUrl = buildUrl + "/86b7f6959bf7b5640452d06239ea8210.loader.js";
     const config = {
       arguments: [],
-      dataUrl: buildUrl + "/596caf633fcba05b563b85b1ee0ab614.data.unityweb",
+      dataUrl: buildUrl + "/106d8739837afcb5ecc59cbc27d57189.data.unityweb",
       frameworkUrl: buildUrl + "/4223d1cdcb205a2e717cbf969c6438da.framework.js.unityweb",
-      codeUrl: buildUrl + "/a9ae43ac02eac5d5ad67fcf9190841ae.wasm.unityweb",
+      codeUrl: buildUrl + "/c4f217cc43821ce99c57bbdc88fde4a9.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "oleg2013",
       productName: "Wall To Wall",
       productVersion: "0.1",
-      devicePixelRatio: 1
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2)
     };
 
     const script = document.createElement("script");
